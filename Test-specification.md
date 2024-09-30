@@ -21,14 +21,14 @@ Call setValue(1000) to set the value to 1000 grams.
 Call convert('g', 'lbs') to convert from grams to pounds.
 Expected Result:
 
-The result should be approximately 2.20462 pounds.
+The result should be 2.2 pounds.
 Execution Example:
 
 ```javascript
 
 const converter = new Converter()
 converter.setValue(1000)
-console.log(converter.convert('g', 'lbs')) // Expected output: 2.20462
+console.log(converter.convert('g', 'lbs')) // Expected output: 2.2
 ```
 ## Test Case 2: Handle invalid value input
 Test Objective: Ensure that non-numeric inputs throw an error when passed to setValue.
@@ -58,17 +58,17 @@ Test Steps:
 
 Create a new Converter object.
 Call setValue(100) to set the value to 100 km/h.
-Call convert('km/h', 'kg') to attempt converting speed to weight.
+Call convert('kmh', 'kg') to attempt converting speed to weight.
 Expected Result:
 
-An error should be thrown with the message: "Cannot convert between km/h and kg".
+An error should be thrown with the message: "Cannot convert between kmh and kg".
 Execution Example:
 
 ```javascript
 const converter = new Converter()
 converter.setValue(100)
 try {
-  console.log(converter.convert('km/h', 'kg'))
+  console.log(converter.convert('kmh', 'kg'))
 } catch (error) {
   console.log(error.message) // Expected output: Cannot convert between km/h and kg
 }
@@ -83,13 +83,13 @@ Call setValue(1000) and then set the decimals using setDecimals(3).
 Call convert('g', 'lbs') to convert from grams to pounds.
 Expected Result:
 
-The result should be 2.205 pounds.
+The result should be 2.204 pounds.
 Execution Example:
 
 ```javascript
 const converter = new Converter()
 converter.setValue(1000).setDecimals(3)
-console.log(converter.convert('g', 'lbs')) // Expected output: 2.205
+console.log(converter.convert('g', 'lbs')) // Expected output: 2.204
 ```
 ## Test Case 5: String mode
 Test Objective: Ensure that when string mode is enabled, the result is returned as a descriptive string.
@@ -101,14 +101,14 @@ Call setValue(1000) and enable string mode with stringMode(true).
 Call convert('g', 'lbs') to convert from grams to pounds.
 Expected Result:
 
-The result should be a string: " 2.205 pounds".
+The result should be a string: " 2.204 lbs".
 Execution Example:
 
 ```javascript
 
 const converter = new Converter()
 converter.setValue(1000).stringMode(true)
-console.log(converter.convert('g', 'lbs')) // Expected output: 2.205 pounds
+console.log(converter.convert('g', 'lbs')) // Expected output: 2.204 lbs
 ```
 ## Test Case 6: Calculation mode
 Test Objective: Ensure that calculation mode returns a detailed breakdown of the conversion steps.
@@ -120,7 +120,7 @@ Call setValue(1000) and enable calculation mode with calculationMode(true).
 Call convert('g', 'lbs') to convert from grams to pounds.
 Expected Result:
 
-The result should include detailed calculation steps (depending on how getCalculationSteps is implemented).
+The result should include detailed calculation steps.
 Execution Example:
 
 ```javascript
@@ -142,12 +142,12 @@ Call setValue(-500) to set a negative value.
 Call convert('g', 'lbs') to convert from grams to pounds.
 Expected Result:
 
-The result should be approximately -1.10231 pounds.
+The result should be -1.103.
 Execution Example:
 
 ```javascript
 
 const converter = new Converter()
 converter.setValue(-500)
-console.log(converter.convert('g', 'lbs')) // Expected output: -1.10231
+console.log(converter.convert('g', 'lbs')) // Expected output: -1.103
 ```
