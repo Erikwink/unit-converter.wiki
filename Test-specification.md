@@ -57,7 +57,7 @@ Test Objective: Verify that converting between different unit types (e.g., speed
 Test Steps:
 
 Create a new Converter object.
-Call setValue(100) to set the value to 100 km/h.
+Call setValue(100) to set the value to 100 kmh.
 Call convert('kmh', 'kg') to attempt converting speed to weight.
 Expected Result:
 
