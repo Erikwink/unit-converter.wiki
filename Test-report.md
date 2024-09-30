@@ -12,5 +12,5 @@ Exempel:
 ``` javascript
 const converter = new Converter();
 converter.setValue(1000);
-console.log(converter.convert('g', 'lbs')); // Förväntat resultat: 2.20462
+console.log(converter.convert('g', 'lbs')); //Result: 2.20462
 ```
