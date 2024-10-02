@@ -92,8 +92,9 @@ converter.setValue(1000).setDecimals(3)
 console.log(converter.convert('g', 'lbs')) // Expected output: 2.204
 ```
 ### 4.1 Decimals rounding point
-Call setValue(37).setDecimals(1) then call setValue(37).setDecimals(2)
-Call Converter.convert('celsius', 'fahrennheit')
+Call Converter.setValue(37).setDecimals(1).convert('celsius', 'fahrennheit')
+Call Converter.setDecimals(2).convert('celsius', 'fahrennheit')
+
 
 Expected Result:
 The result should be 98.6 and 98.60
@@ -105,6 +106,32 @@ converter.setValue(37)setDecimals(1)
   converter.setDecimals(2)
   console.log(converter.convert('celsius', 'fahrenheit')) // Expected: 98.60
 ``` 
+
+### 4.2 Negative numbers
+Call converter.setValue(-19.454).setDecimals(0).convert('celsius', 'fahrennheit')
+Call Converter.setDecimals(2).convert('celsius', 'fahrennheit')
+
+Expected Result:
+The result should be -3 and -3.01
+
+Execution Example:
+```js
+converter.setValue(-19.454).setDecimals(0)
+  console.log(converter.convert('celsius', 'fahrenheit')) // Expected: -3
+  converter.setDecimals(2)
+  console.log(converter.convert('celsius', 'fahrenheit')) // Expected: -3.01
+``` 
+### 4.3 Numbers below 1
+Call converter.setValue(156).setDecimals(2).convert('g', 'kg')
+
+Expected result: 
+The result should be 0.15
+
+Execution Example:
+```js
+  console.log(converter.setValue(156).setDecimals(2).convert('g', 'kg')) // Expected: 0.15
+``` 
+
 ## Test Case 5: String mode
 Test Objective: Ensure that when string mode is enabled, the result is returned as a descriptive string.
 
