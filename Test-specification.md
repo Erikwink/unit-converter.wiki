@@ -1,9 +1,5 @@
-## Objective:
+## Test Specification:
 The purpose of these tests is to validate the functionality, error handling, and edge cases of the Converter class, ensuring that unit conversions (weight, speed, temperature) are performed correctly and consistently.
-
-## Scope:
-The tests will cover the following functionalities of the Converter class:
-
 * Setting values and converting between units.
 * Handling invalid inputs.
 * Decimal rounding.
