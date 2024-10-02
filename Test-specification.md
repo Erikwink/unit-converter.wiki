@@ -91,6 +91,20 @@ const converter = new Converter()
 converter.setValue(1000).setDecimals(3)
 console.log(converter.convert('g', 'lbs')) // Expected output: 2.204
 ```
+### 4.1 Decimals rounding point
+Call setValue(37).setDecimals(1) then call setValue(37).setDecimals(2)
+Call Converter.convert('celsius', 'fahrennheit')
+
+Expected Result:
+The result should be 98.6 and 98.60
+
+Execution Example:
+```js
+converter.setValue(37)setDecimals(1)
+  console.log(converter.convert('celsius', 'fahrenheit')) // Expected: 98.6
+  converter.setDecimals(2)
+  console.log(converter.convert('celsius', 'fahrenheit')) // Expected: 98.60
+``` 
 ## Test Case 5: String mode
 Test Objective: Ensure that when string mode is enabled, the result is returned as a descriptive string.
 
