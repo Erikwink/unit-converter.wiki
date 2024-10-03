@@ -1,7 +1,7 @@
 |Names|Reflections from Clean Code chapter 2|
 |--|--|
 |1 **converter**<br> Name of the main class|**Class Names** <br> Converter is a noun but could be more clear with a name like unit-converter <br> **Use Prononceable Names**<br> Converter is easy to pronounce.|
-|2 **toStandardMessure** <br> name of object key in my converters|**Avoid Disinformation** <br> Misspelled name can cause confusion when developing further. Change the name! |
+|2 **toStandardMessure** <br> name of object key in my converters|**Avoid Disinformation** <br> Misspelled name can cause confusion when developing further. Ive changed the name to "toStandardMeasure".<br>**Use Intention-Revealing Names**<br>**Add Meaningfull Context** <br> i decided to change the name again to "ToStandardMeasurement" to make it more descriptiv and fit in the context. |
 |3 **fromStandardUnit(value, unit)**<br> Method inside baseConverter, that converts the value to the standard value| **Descriptiv names** <br>Changed the name from "fromUnit" to make it more descriptiv<br>**Don’t Add Gratuitous Context** <br> In the context the unit in the name might seem unessecary and fromStandard might be enough.|
 |4 **formOfUnits** <br> Name of object key in converters |**Use intention-revealing names** <br> Could be clearer what that the name represents. Like unitSystem|
 |5 **setValue** <br> Public method that sets the value of conversion|**Method Names**<br> SetValue is a verb that indicates an action. <br> **Use intention revealing names** <br> Could be more specific with "setInputValue".|
