@@ -27,6 +27,7 @@ A method that returns a value but changes a state aswell "***Command Query Separ
 ## Reflection
 Reading _Clean Code_ and working on this module have made me think a bit differently about coding. Ive realised some things that i lack while coding. A thing that i thoguht a lot about is that ive been writing code for myself and not really thinking long term. I went back and looked at some of my old code and it wasn't really easy to understand. I broke the ***Avoid Disinformation*** principe a lot. Some variable names were just taken in a hurry and never changed. Spelling them wrong is something i still do but now i realise the problem with it. 
 ***Do One Thing*** and ***Small functions*** is something i need to practise on. I think that its more time consuming to make several small functions that does one thing but in the long term that will make coding easier in general. I think that understanding ***Levels of abstraction*** will help brake out functionality into different methods.
+
 When ive been naming my functions and methods i think that ive always tried to make them descriptive. But the mindset of trying to make the user understand the function or method without needing to read commets is a good takeaway. I think that if you apply ***Do One Thing*** and ***Small functions*** making ***descriptive names*** will be easier aswell. 
 Looking at my old code i dont really see a lot of functions with more than two arguments but in the future i will try to make functions with one or less argument following the ***function arguments*** rules.
 
